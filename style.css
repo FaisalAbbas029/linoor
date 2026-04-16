@@ -1,0 +1,580 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: teko, sans-serif;
+}
+
+header {
+    background-image: url(images/bg.jpg);
+    height: 130vh;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header nav {
+    background-color: rgba(0, 0, 0, 0.342);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+    border-bottom: 1px solid white;
+    position: fixed;
+    width: 100%;
+    height: auto;
+    z-index: 5;
+
+}
+
+header nav img {
+    width: 100px;
+    height: 30px;
+}
+
+header nav .main-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+
+header nav ul li a {
+    font-size: 20px;
+    font-family: teko, sans-serif;
+    color: white;
+    border-bottom: 2px solid transparent;
+}
+
+
+
+
+header nav ul li a:hover {
+    border-bottom: 2px solid orange;
+    transition: 0.3s all ease;
+}
+
+header nav .main-links ul li .icon:hover {
+    border-bottom: 2px solid transparent;
+}
+
+
+header nav .contact {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 15px;
+    padding: 40px 0px 40px 10px;
+    border-left: 1px solid white;
+
+}
+
+
+header nav .contact i {
+    color: white;
+    padding-left: 10px;
+    font-size: 30px
+}
+
+header nav .contact div a {
+    color: white;
+    font-size: 18px;
+    border-bottom: 2px solid transparent;
+}
+
+
+header nav .contact div a:hover {
+    border-bottom: 2px solid white;
+    transition: .3s all ease;
+}
+
+
+/* respinsive icon  */
+header nav .main-links .icon-responsive {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+header nav .main-links .icon-responsive li a {
+    color: white;
+    display: none;
+}
+
+/* responsive Button  */
+header nav .main-links .btn button {
+    padding: 1px 5px;
+    font-weight: 800;
+    display: none;
+    background-color: white;
+    color: orange;
+    border: transparent;
+    border-radius: 3px;
+
+
+}
+
+/* responsive  navbar */
+@media (max-width:1180px) {
+
+    header nav .main-links ul,
+    header nav .main-links .contact {
+        display: none;
+    }
+
+    header nav .main-links .icon-responsive li a {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding-right: 20px;
+    }
+
+    header nav .main-links .btn {
+        padding: 40px 0px;
+        border-left: 1px solid white;
+
+    }
+
+    header nav .main-links .btn button {
+        display: block;
+        font-weight: 800;
+        padding: 0px 6px;
+        margin-left: 30px;
+
+    }
+
+}
+
+
+
+
+
+
+/* TEXT WAPPER  */
+
+/* text  */
+header .text-wapper {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+
+}
+
+header .text-wapper .text {
+    padding: 300px 0px 100px 0px;
+}
+
+header .text-wapper .text h1 {
+    font-size: 140px;
+    font-family: teko;
+    color: white;
+    line-height: 110px;
+}
+
+
+
+header .text-wapper .text h3 {
+    font-size: 25px;
+    font-family: teko;
+    color: white;
+}
+
+header .text-wapper .btn {
+    padding-bottom: 50px;
+}
+
+header .text-wapper .btn a {
+    background-color: orange;
+    padding: 15px 30px;
+    border-radius: 10px;
+    color: black;
+    font-family: teko;
+    font-size: 18px;
+    align-items: center;
+
+}
+
+header .text-wapper .btn a:hover {
+    background-color: black;
+    color: white;
+    transition: .3s all ease;
+}
+
+
+/* respoonsive for tab  */
+@media (max-width:1180px) {
+
+
+    header .text-wapper {
+        width: 100%;
+        height: 100%;
+        padding: 25px;
+    }
+
+    header .text-wapper .text h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    header .text-wapper .text h1 {
+        font-size: 80px;
+        line-height: 70px;
+
+    }
+
+    header .text-wapper .text .btn {
+        padding-top: 50px;
+        margin-left: 30px;
+    }
+}
+
+/* responsive for mobile  */
+@media (max-width:400px) {
+
+    header .text-wapper {
+        padding: 15px;
+    }
+
+    header .text-wapper .text {
+        padding: 0px;
+        text-align: center;
+    }
+
+    header .text-wapper .text h1 {
+        font-size: 46px;
+        text-align: center;
+        line-height: 45px;
+    }
+
+    header .text-wapper .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px 0px;
+
+    }
+
+}
+
+
+/* section one  */
+
+.sec-one {
+    width: 100%;
+    height: auto;
+    background-color: #232323;
+}
+
+.sec-one .div-wapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+/* Box  */
+
+.sec-one .div-wapper .box {
+    width: 40%;
+    height: auto;
+    padding: 0px 15px;
+}
+
+
+.sec-one .div-wapper .box h2 {
+    font-size: 70px;
+    font-family: teko, sans-serif;
+    color: white;
+    line-height: 0.9em;
+    font-weight: 400;
+}
+
+.sec-one .div-wapper .box .dot {
+    color: orange;
+}
+
+.sec-one .div-wapper .box p {
+    color: white;
+    font-family: teko, sans-serif;
+    line-height: 2.125em;
+    font-weight: 400;
+    padding-bottom: 30px;
+}
+
+/* section two  */
+.sec-two {
+    width: 100%;
+    height: auto;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* img wapper  */
+.sec-two .img-wapper {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px;
+    position: relative;
+}
+
+.sec-two .img-wapper .img1 img {
+    width: 450px;
+    height: auto;
+    border-left: 10px solid orange;
+    padding-left: 100px;
+    border-radius: 10px;
+    position: absolute;
+    top: -350px;
+    left: 120px;
+
+}
+
+.sec-two .img-wapper .img2 img {
+    width: 400px;
+    position: absolute;
+    top: -50px;
+    border-radius: 10px;
+}
+
+/* text wapper */
+.sec-two .text-wapper {
+    width: 50%;
+    height: auto;
+    padding: 0px 15px;
+    margin-bottom: 30px;
+}
+
+.sec-two .text-wapper h2 {
+    font-size: 70px;
+    line-height: .9em;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+
+.sec-two .text-wapper h3 {
+    padding-top: 30px;
+    line-height: 24px;
+    font-size: 26px;
+    font-weight: 300;
+    color: orange;
+    text-transform: uppercase;
+}
+
+.sec-two .text-wapper p {
+    font-family: rubik;
+    margin-bottom: 32px;
+    line-height: 2.125em;
+
+}
+
+.sec-two .text-wapper .points {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.sec-two .text-wapper .points ul {
+    list-style: none;
+
+}
+
+.sec-two .text-wapper .points ul li i {
+    color: orange;
+    padding-right: 15px;
+
+}
+
+.sec-two .text-wapper .points .since {
+    border-left: 2px solid orange;
+    margin-left: 20px;
+}
+
+.sec-two .text-wapper .points .since li {
+    background: black;
+    color: white;
+    font-size: 24px;
+    padding: 20px;
+    width: 90px;
+    height: 90px;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: 30px;
+    box-shadow: rgba(0, 0, 0, 0.253) -10px -6px 3px;
+
+}
+
+/* button  */
+.sec-two .text-wapper .btn {
+    padding-bottom: 50px;
+    margin-top: 100px;
+
+}
+
+.sec-two .text-wapper .btn a {
+    background-color: orange;
+    padding: 15px 30px;
+    border-radius: 10px;
+    color: black;
+    font-family: teko;
+    font-size: 18px;
+    align-items: center;
+
+
+
+
+}
+
+.sec-two .text-wapper .btn a:hover {
+    background-color: black;
+    color: white;
+    transition: .3s all ease;
+}
+
+
+
+@media(max-width:1180px) {
+
+
+
+    .sec-two {
+        display: flex;
+        flex-direction: column-reverse;
+
+        padding: 30px;
+    }
+
+
+    .sec-two .img-wapper {
+        position: relative;
+        top: 350px;
+        left: -150px;
+
+    }
+
+    .sec-two .text-wapper {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+@media (max-width:768px) {
+
+
+
+
+    .sec-two .img-wapper {
+        position: none;
+    }
+
+    .sec-two .img-wapper .img1 img {
+        width: 300px;
+        left: 50px;
+        padding-left: 10px;
+
+    }
+
+    .sec-two .img-wapper .img2 img {
+        position: relative;
+        width: 300px;
+        left: 50px;
+        top: -40px;
+
+    }
+
+
+
+    .sec-two .text-wapper h2 {
+        font-size: 50px;
+        line-height: 1.5em;
+
+    }
+
+    .sec-two .text-wapper h3 {
+        font-size: 26px;
+        text-transform: uppercase;
+        font-weight: 300;
+        letter-spacing: 0;
+        color: orange;
+        font-family: teko;
+        line-height: 34px;
+
+    }
+
+    .sec-two .text-wapper .points {
+        display: flex;
+        flex-direction: column;
+        align-items: first baseline;
+    }
+
+
+
+    .sec-two .text-wapper .points ul li {
+        line-height: 1.7em;
+        margin-bottom: 10px;
+    }
+
+
+    .sec-two .text-wapper .points .since li {
+        font-size: 15px;
+    }
+
+    .sec-two .text-wapper .points .since li {
+        width: 70px;
+        height: 70px;
+        margin-left: 25px;
+        padding: 10px;
+    }
+
+
+}
+
+@media (max-width:400px) {
+    .sec-two {
+        padding: 15px;
+        width: 100%;
+    }
+
+    .sec-two .text-wapper h2 {
+        font-size: 30px;
+    }
+
+    .sec-two .text-wapper h3 {
+        font-size: 20px;
+        padding-top: 20px;
+    }
+
+    .sec-two .text-wapper p {
+        line-height: .9em;
+        margin-bottom: 23px;
+    }
+
+    .sec-two .text-wapper .points {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sec-two .text-wapper .points ul li {
+        font-size: 15px;
+
+    }
+}
